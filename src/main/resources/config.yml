@@ -1,0 +1,52 @@
+reset-seconds: 300       # как часто обновляется шахта
+blocks-per-tick: 4000    # меньше = меньше лагов
+max-volume: 100000
+announce: [epic, mythic, legendary]   # о каких редкостях писать всем
+
+# chance - шанс выпадения редкости, blocks - веса блоков внутри шахты
+rarities:
+  common:
+    title: "&7&lОБЫЧНАЯ"
+    chance: 50
+    blocks:
+      STONE: 75
+      COAL_ORE: 15
+      COPPER_ORE: 7
+      IRON_ORE: 3
+  rare:
+    title: "&9&lРЕДКАЯ"
+    chance: 28
+    blocks:
+      STONE: 62
+      COAL_ORE: 14
+      IRON_ORE: 14
+      GOLD_ORE: 7
+      LAPIS_ORE: 3
+  epic:
+    title: "&5&lЭПИЧЕСКАЯ"
+    chance: 14
+    blocks:
+      STONE: 52
+      IRON_ORE: 20
+      GOLD_ORE: 14
+      REDSTONE_ORE: 8
+      DIAMOND_ORE: 4
+      EMERALD_ORE: 2
+  mythic:
+    title: "&d&lМИФИЧЕСКАЯ"
+    chance: 6
+    blocks:
+      STONE: 42
+      GOLD_ORE: 25
+      IRON_ORE: 15
+      DIAMOND_ORE: 12
+      EMERALD_ORE: 6
+  legendary:
+    title: "&6&lЛЕГЕНДАРНАЯ"
+    chance: 2
+    blocks:
+      STONE: 30
+      GOLD_ORE: 25
+      DIAMOND_ORE: 25
+      EMERALD_ORE: 17
+      ANCIENT_DEBRIS: 3

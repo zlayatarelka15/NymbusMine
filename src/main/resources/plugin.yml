@@ -1,0 +1,12 @@
+name: NymbusMine
+version: '1.0.0'
+main: me.nymbus.mine.Main
+api-version: '1.21'
+commands:
+  mine:
+    description: Управление автошахтами
+    usage: /mine
+    permission: nymbusmine.admin
+permissions:
+  nymbusmine.admin:
+    default: op
